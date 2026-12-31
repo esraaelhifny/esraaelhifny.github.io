@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Esraa, Video Editor</title>
+<meta name="claude:search" content="A cinematic purple portfolio website for a video editor who cuts ad reels and talking-head videos. Visitors can read about the work and open the Vimeo showreel.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#150a22;--plum:#2c1248;--violet:#8b4fd1;--lilac:#d9c2f5;--text:#f7f2fc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{background:var(--bg);color:var(--text);font:400 1rem/1.7 Manrope,system-ui,sans-serif}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding:3rem 6vw;background:radial-gradient(90% 70% at 75% 25%,#8b4fd1aa,transparent 65%),radial-gradient(60% 50% at 10% 90%,#1f6f7a55,transparent),var(--plum);border-block:5vh solid #000}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;font-weight:700;line-height:1.15}
+h1{font-size:clamp(3rem,13vw,8rem)}
+.hero p{color:var(--lilac);max-width:32ch;margin:1rem 0 2rem;font-size:1.15rem}
+a.btn{display:inline-block;align-self:flex-start;padding:.85rem 1.6rem;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none}
+a.btn:hover{background:var(--lilac)}
+a:focus-visible{outline:3px solid var(--lilac);outline-offset:3px}
+.line{height:4px;background:#ffffff33;margin-top:3rem;position:relative}
+.line::after{content:"";position:absolute;width:2px;height:28px;top:-12px;background:var(--text);animation:play 12s linear infinite}
+@keyframes play{from{left:0}to{left:100%}}
+@media (prefers-reduced-motion:reduce){.line::after{animation:none;left:35%}}
+section{padding:4.5rem 6vw;max-width:68rem;margin:auto}
+h2{font-size:clamp(2rem,7vw,3.2rem);margin-bottom:1.5rem}
+.work{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
+.work a{display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:16/9;padding:1.2rem;color:var(--text);text-decoration:none;background:linear-gradient(135deg,var(--violet),var(--plum) 70%);border-block:14px solid #000}
+.work a+a{background:linear-gradient(225deg,#2a7d86,var(--plum) 70%)}
+.work h3{font-size:1.7rem}
+.work a:hover{filter:brightness(1.2)}
+.end{text-align:center}
+</style>
+</head>
+<body>
+<header class="hero">
+<h1>Esraa</h1>
+<p>Video editor based in Egypt, cutting ad reels and talking-head videos for local and international clients.</p>
+<a class="btn" href="https://vimeo.com/esraavideoeditor" target="_blank" rel="noopener">Watch my work on Vimeo</a>
+<div class="line" aria-hidden="true"></div>
+</header>
+<main>
+<section>
+<h2>Selected videos</h2>
+<div class="work">
+<figure><h3>Showreel</h3><iframe src="https://player.vimeo.com/video/1045597951" title="Showreel" allow="fullscreen; picture-in-picture" loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;background:#000"></iframe><a style="color:var(--lilac)" href="https://vimeo.com/1045597951" target="_blank" rel="noopener">Watch on Vimeo</a></figure>
+<figure><h3>Bakery</h3><iframe src="https://player.vimeo.com/video/1050294803" title="Bakery" allow="fullscreen; picture-in-picture" loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;background:#000"></iframe><a style="color:var(--lilac)" href="https://vimeo.com/1050294803" target="_blank" rel="noopener">Watch on Vimeo</a></figure>
+<figure><h3>Travel</h3><iframe src="https://player.vimeo.com/video/930560730" title="Travel" allow="fullscreen; picture-in-picture" loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;background:#000"></iframe><a style="color:var(--lilac)" href="https://vimeo.com/930560730" target="_blank" rel="noopener">Watch on Vimeo</a></figure>
+<figure><h3>Men’s grooming salon</h3><iframe src="https://player.vimeo.com/video/915539368" title="Men’s grooming salon" allow="fullscreen; picture-in-picture" loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;background:#000"></iframe><a style="color:var(--lilac)" href="https://vimeo.com/915539368" target="_blank" rel="noopener">Watch on Vimeo</a></figure>
+</div>
+</section>
+<section>
+<h2>What I edit</h2>
+<div class="work">
+<a href="https://vimeo.com/esraavideoeditor" target="_blank" rel="noopener"><h3>Ad reels</h3><span>Short, punchy edits made to stop the scroll.</span></a>
+<a href="https://vimeo.com/esraavideoeditor" target="_blank" rel="noopener"><h3>Talking-head videos</h3><span>Clean cuts that keep the speaker clear and engaging.</span></a>
+</div>
+</section>
+<section class="end">
+<h2>Have footage that needs a cut?</h2>
+<p><a class="btn" href="https://wa.me/esraaelhifny" target="_blank" rel="noopener">Message me on WhatsApp</a></p>
+<p style="margin-top:1.2rem">Email: <a style="color:var(--lilac)" href="mailto:eelhifny@gmail.com">eelhifny@gmail.com</a></p>
+</section>
+</main>
+</body>
+</html>
