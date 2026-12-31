@@ -30,7 +30,8 @@ h2{font-size:clamp(2rem,7vw,3.2rem);margin-bottom:1.5rem}
 .work h3{font-size:1.7rem}
 .work a:hover{filter:brightness(1.2)}
 .end{text-align:center}
-.play{display:block;width:100%;aspect-ratio:16/9;margin-bottom:.5rem;border:0;background:linear-gradient(135deg,var(--violet),#000);color:var(--text);font:700 1.2rem Manrope,sans-serif;cursor:pointer}
+.hero a.btn{padding:.5rem 1rem;font-size:.85rem}
+.work figure a{display:inline-block;aspect-ratio:auto;background:none;border:0;padding:.3rem 0;margin-bottom:.8rem;font-size:.8rem;line-height:1.3;color:var(--lilac);text-decoration:underline}
 </style>
 </head>
 <body>
@@ -44,10 +45,10 @@ h2{font-size:clamp(2rem,7vw,3.2rem);margin-bottom:1.5rem}
 <section>
 <h2>Selected videos</h2>
 <div class="work">
-<figure><h3>Showreel</h3><button class="play" type="button" data-id="1045597951" aria-label="Play Showreel">▶ Play</button><a style="color:var(--lilac)" href="https://vimeo.com/1045597951" target="_blank" rel="noopener">Watch on Vimeo</a></figure>
-<figure><h3>Bakery</h3><button class="play" type="button" data-id="1050294803" aria-label="Play Bakery">▶ Play</button><a style="color:var(--lilac)" href="https://vimeo.com/1050294803" target="_blank" rel="noopener">Watch on Vimeo</a></figure>
-<figure><h3>Travel</h3><button class="play" type="button" data-id="930560730" aria-label="Play Travel">▶ Play</button><a style="color:var(--lilac)" href="https://vimeo.com/930560730" target="_blank" rel="noopener">Watch on Vimeo</a></figure>
-<figure><h3>Men’s grooming salon</h3><button class="play" type="button" data-id="915539368" aria-label="Play Men’s grooming salon">▶ Play</button><a style="color:var(--lilac)" href="https://vimeo.com/915539368" target="_blank" rel="noopener">Watch on Vimeo</a></figure>
+<figure><h3>Showreel</h3><iframe src="https://player.vimeo.com/video/1045597951" title="Showreel" allow="fullscreen; picture-in-picture" loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;background:#000"></iframe><a style="color:var(--lilac)" href="https://vimeo.com/1045597951" target="_blank" rel="noopener">Watch on Vimeo</a></figure>
+<figure><h3>Bakery</h3><iframe src="https://player.vimeo.com/video/1050294803" title="Bakery" allow="fullscreen; picture-in-picture" loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;background:#000"></iframe><a style="color:var(--lilac)" href="https://vimeo.com/1050294803" target="_blank" rel="noopener">Watch on Vimeo</a></figure>
+<figure><h3>Travel</h3><iframe src="https://player.vimeo.com/video/930560730" title="Travel" allow="fullscreen; picture-in-picture" loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;background:#000"></iframe><a style="color:var(--lilac)" href="https://vimeo.com/930560730" target="_blank" rel="noopener">Watch on Vimeo</a></figure>
+<figure><h3>Men’s grooming salon</h3><iframe src="https://player.vimeo.com/video/915539368" title="Men’s grooming salon" allow="fullscreen; picture-in-picture" loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;background:#000"></iframe><a style="color:var(--lilac)" href="https://vimeo.com/915539368" target="_blank" rel="noopener">Watch on Vimeo</a></figure>
 </div>
 </section>
 <section>
@@ -63,15 +64,5 @@ h2{font-size:clamp(2rem,7vw,3.2rem);margin-bottom:1.5rem}
 <p style="margin-top:1.2rem">Email: <a style="color:var(--lilac)" href="mailto:eelhifny@gmail.com">eelhifny@gmail.com</a></p>
 </section>
 </main>
-<script>
-document.querySelectorAll('.play').forEach(function(b){b.addEventListener('click',function(){
-var f=document.createElement('iframe');
-f.src='https://player.vimeo.com/video/'+b.dataset.id+'?autoplay=1';
-f.allow='autoplay; fullscreen; picture-in-picture';
-f.title=b.getAttribute('aria-label');
-f.style.cssText='width:100%;aspect-ratio:16/9;border:0;background:#000';
-b.replaceWith(f);
-});});
-</script>
 </body>
 </html>
